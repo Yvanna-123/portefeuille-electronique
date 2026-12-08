@@ -84,7 +84,8 @@ class HomePage extends ConsumerWidget {
                 header: true,
                 child: Text(
                   'Bonjour${user == null || user.firstName.isEmpty ? '' : ', ${user.firstName}'}',
-                  style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800),
+                  style: const TextStyle(
+                      fontSize: 24, fontWeight: FontWeight.w800),
                 ),
               ),
               const SizedBox(height: 4),
@@ -122,12 +123,14 @@ class HomePage extends ConsumerWidget {
                       header: true,
                       child: const Text(
                         'Dernières opérations',
-                        style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
+                        style: TextStyle(
+                            fontSize: 18, fontWeight: FontWeight.w800),
                       ),
                     ),
                   ),
                   TextButton(
-                    style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
+                    style:
+                        TextButton.styleFrom(minimumSize: const Size(48, 48)),
                     onPressed: () => context.go('/history'),
                     child: const Text('Voir tout'),
                   ),
@@ -268,7 +271,8 @@ class _QuickAction extends StatelessWidget {
                 label,
                 maxLines: 2,
                 textAlign: TextAlign.center,
-                style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12),
+                style:
+                    const TextStyle(fontWeight: FontWeight.w700, fontSize: 12),
               ),
             ],
           ),
@@ -459,7 +463,8 @@ class _BeneficiaryChip extends StatelessWidget {
         borderRadius: BorderRadius.circular(16),
         onTap: open,
         child: ConstrainedBox(
-          constraints: const BoxConstraints(minWidth: 72, maxWidth: 96, minHeight: 48),
+          constraints:
+              const BoxConstraints(minWidth: 72, maxWidth: 96, minHeight: 48),
           child: Padding(
             padding: const EdgeInsets.symmetric(vertical: 4, horizontal: 4),
             child: Column(
@@ -482,7 +487,8 @@ class _BeneficiaryChip extends StatelessWidget {
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   textAlign: TextAlign.center,
-                  style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700),
+                  style: const TextStyle(
+                      fontSize: 12, fontWeight: FontWeight.w700),
                 ),
               ],
             ),
